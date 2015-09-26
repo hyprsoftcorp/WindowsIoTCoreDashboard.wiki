@@ -1,11 +1,23 @@
+##Home Page##
 ![Home Page](http://www.hyprsoft.com/content/images/iot/01.jpg)
 
-![Installed and Running Applications](http://www.hyprsoft.com/content/images/iot/02.jpg)
+##Device Settings##
+![Device Settings](http://www.hyprsoft.com/content/images/iot/02.jpg)
 
-![Devices](http://www.hyprsoft.com/content/images/iot/03.jpg)
+##Run a Command##
+![Run a Command](http://www.hyprsoft.com/content/images/iot/03.jpg)
 
-![Networking Configuration](http://www.hyprsoft.com/content/images/iot/04.jpg)
+##Applications##
+![Applications](http://www.hyprsoft.com/content/images/iot/04.jpg)
 
-![Wifi Configuration](http://www.hyprsoft.com/content/images/iot/05.jpg)
+##Devices##
+![Devices](http://www.hyprsoft.com/content/images/iot/05.jpg)
 
-![Processes](http://www.hyprsoft.com/content/images/iot/06.jpg)
+##IP Configuration##
+![IP Configuration](http://www.hyprsoft.com/content/images/iot/06.jpg)
+
+##Wi-Fi Configuration##
+![Wi-Fi Configuration](http://www.hyprsoft.com/content/images/iot/07.jpg)
+
+##Processes##
+![Processes](http://www.hyprsoft.com/content/images/iot/08.jpg)
