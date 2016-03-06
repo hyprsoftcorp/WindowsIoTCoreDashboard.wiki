@@ -1,23 +1,23 @@
 ##Home Page##
-![Home Page](http://www.hyprsoft.com/content/images/iot/01.jpg)
+![Home Page](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-01.jpg)
 
 ##Device Settings##
-![Device Settings](http://www.hyprsoft.com/content/images/iot/02.jpg)
+![Device Settings](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-02.jpg)
 
 ##Run a Command##
-![Run a Command](http://www.hyprsoft.com/content/images/iot/03.jpg)
+![Run a Command](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-03.jpg)
 
 ##Applications##
-![Applications](http://www.hyprsoft.com/content/images/iot/04.jpg)
+![Applications](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-04.jpg)
 
 ##Devices##
-![Devices](http://www.hyprsoft.com/content/images/iot/05.jpg)
+![Devices](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-05.jpg)
 
 ##IP Configuration##
-![IP Configuration](http://www.hyprsoft.com/content/images/iot/06.jpg)
+![IP Configuration](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-06.jpg)
 
 ##Wi-Fi Configuration##
-![Wi-Fi Configuration](http://www.hyprsoft.com/content/images/iot/07.jpg)
+![Wi-Fi Configuration](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-07.jpg)
 
 ##Processes##
-![Processes](http://www.hyprsoft.com/content/images/iot/08.jpg)
+![Processes](https://splitwarecorp.blob.core.windows.net/public/iot-screenshot-08.jpg)
